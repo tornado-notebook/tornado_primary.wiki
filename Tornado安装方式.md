@@ -15,11 +15,13 @@ https://files.pythonhosted.org/packages/cf/44/cc9590db23758ee7906d40cacff06c02a2
 ```
 
 2.MacOS系统安装Tornado（全局安装）
+
 方式一：工具安装
 ```powershell
 # 互联网环境，使用豆瓣镜像源
 > pip install -i https://pypi.douban.com/simple
 ```
+
 方式二：源码安装
 ```powershell
 # 互联网环境，下载软件
@@ -31,11 +33,13 @@ $ sudo python setup.py install
 
 
 3.Linux系统安装Tornado（全局安装）
+
 方式一：工具安装
 ```powershell
 # 互联网环境，使用豆瓣镜像源
 $ sudo pip install -i https://pypi.douban.com/simple
 ```
+
 方式二：源码安装
 ```powershell
 # 互联网环境，下载软件
